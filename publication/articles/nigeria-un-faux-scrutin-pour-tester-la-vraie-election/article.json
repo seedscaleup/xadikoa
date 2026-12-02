@@ -1,0 +1,70 @@
+{
+ "titre": "Nigeria : un faux scrutin pour tester la vraie élection",
+ "rubrique": "actu",
+ "chapo": "À sept semaines de la présidentielle du 16 janvier 2027, la commission électorale nigériane a organisé une répétition générale dans tout le pays. Machines lentes, retards, cartes SIM capricieuses : l'exercice a montré ce qui reste à réparer.",
+ "corps": [
+  {
+   "_type": "paragraphe",
+   "texte": "Le Nigeria répète son élection comme on répète un concert. Le 28 novembre, la Commission électorale nationale indépendante (INEC) a organisé un exercice blanc d'accréditation des électeurs et de transmission des résultats dans les 36 États et le territoire de la capitale fédérale, rapportent ARISE News et le quotidien THISDAY."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Éviter le fiasco de 2023"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Objectif : tester les nouvelles machines BVAS, qui identifient les électeurs par empreinte et reconnaissance faciale, et le portail IReV, où les résultats de chaque bureau de vote sont publiés. En 2023, des pannes de transmission avaient terni l'élection. L'INEC dit avoir acheté 57 000 nouvelles machines, changé les batteries des anciennes et créé des entrepôts climatisés."
+  },
+  {
+   "_type": "citation",
+   "texte": "« Sous la direction du professeur Joash Amupitan, une répétition du problème de 2023 n'arrivera pas. » — Adedayo Oketola, porte-parole du président de l'INEC"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Un nouveau formulaire électronique, le eEC8A, bloque automatiquement un résultat si le nombre de votes dépasse celui des électeurs accrédités ou si les scores ne tombent pas juste."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Ce que la répétition a révélé"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "L'organisation Yiaga Africa, qui a observé 300 bureaux de vote, estime que les machines ont fonctionné de façon satisfaisante dans la plupart des cas. Mais seuls 36 % des bureaux avaient commencé à 9 h 30, et 64 % à 10 h. Dans 68 % des bureaux, il fallait une à deux minutes par électeur ; dans 27 %, trois à cinq minutes."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Quelques scènes parlent d'elles-mêmes : dans l'État de Sokoto, une machine est restée en panne une heure avant de fonctionner… une fois sa carte SIM MTN remplacée par une carte Airtel. Dans l'Ekiti, une machine chargée de 512 électeurs n'a pas pu être réparée sur place car elle avait été configurée à Abuja. À Kano, THISDAY a vu un bureau où seuls 5 électeurs sur 75 avaient été accrédités à 10 h."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Une idée à copier ?"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Tester le matériel en conditions réelles avant le jour J, et laisser des observateurs publier les problèmes : c'est exactement ce qui manque à beaucoup d'élections sur le continent, où les pannes se découvrent le jour du vote. Reste à voir si l'INEC corrigera tout d'ici le 16 janvier."
+  },
+  {
+   "_type": "aRetenir",
+   "texte": "Le 28 novembre, le Nigeria a organisé un scrutin blanc dans tout le pays pour tester ses machines avant la présidentielle du 16 janvier 2027. Retards et pannes ont été relevés par les observateurs."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Recevez l'actu XADIKOA chaque jour sur WhatsApp : https://whatsapp.com/channel/0029VbE2m7u0wajvDTnIfs2Y"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Source : ARISE News / THISDAY, « 2027: INEC tests BVAS, IReV in mock election, vows no repeat of 2023 glitch » et « Yiaga Africa: INEC mock exercise exposes BVAS, results upload gaps », novembre 2026 — https://www.arise.tv/2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch/"
+  }
+ ],
+ "themes": [
+  "Nigeria",
+  "élections",
+  "INEC",
+  "BVAS",
+  "démocratie",
+  "2027"
+ ],
+ "photoDescription": "Électeurs faisant la queue devant un bureau de vote à Pantami, dans l'État de Gombe, au Nigeria",
+ "photoLegende": "Des électeurs font la queue à Pantami (État de Gombe) lors de la présidentielle de 2023 (photo d'illustration).",
+ "photoCredit": "Iyusuf615 / Wikimedia Commons (CC BY-SA 4.0)"
+}
