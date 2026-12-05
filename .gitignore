@@ -6,3 +6,6 @@ studio/.sanity/
 .env
 .env.*
 schema-extract.json
+
+# Carte du code Graphify (M-021), reconstruite à chaque session
+graphify-out/
