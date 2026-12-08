@@ -1,0 +1,62 @@
+{
+ "titre": "Cyberattaque : cinq terminaux à conteneurs sud-africains en force majeure",
+ "rubrique": "business",
+ "chapo": "Un logiciel malveillant a suffi à gripper la machine. Transnet Port Terminals a déclaré la force majeure le 6 décembre après une cyberattaque qui a touché cinq terminaux à conteneurs. Quand un virus informatique ralentit l'une des portes d'entrée du continent, tout le commerce le sent.",
+ "corps": [
+  {
+   "_type": "paragraphe",
+   "texte": "Tout commence un vendredi. Un logiciel malveillant est détecté sur le système d'exploitation d'un des terminaux de Transnet Port Terminals, la filiale portuaire de l'entreprise publique sud-africaine de logistique Transnet. Par précaution, le système est isolé. Deux jours plus tard, le dimanche 6 décembre, la société déclare la force majeure, rapporte Business Tech Africa."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Cinq terminaux touchés"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Selon Transnet, la menace a été contenue et aucune compromission de données n'a été identifiée. Mais les opérations de cinq terminaux à conteneurs ont été perturbées. Les équipes de cybersécurité ont lancé la remise en état et des mesures de continuité d'activité sont en place."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Le Durban Gateway Terminal, exploité de manière indépendante, n'est pas concerné : il fonctionne sur un système informatique séparé de celui des autres ports gérés par Transnet."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "La force majeure, c'est quoi ?"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Déclarer la force majeure, c'est prévenir clients et partenaires qu'un événement imprévisible empêche de tenir ses engagements. Concrètement, cela protège l'opérateur face aux retards de chargement et de déchargement des navires pendant la crise."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Un signal pour tout le continent"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Les ports sud-africains sont des points de passage majeurs pour les marchandises qui entrent et sortent d'Afrique australe. Cette attaque rappelle une réalité qui concerne toutes les économies africaines en pleine numérisation : plus les infrastructures sont connectées, plus la cybersécurité devient un enjeu économique, au même titre que les routes ou l'électricité."
+  },
+  {
+   "_type": "aRetenir",
+   "texte": "Le 6 décembre 2026, Transnet Port Terminals a déclaré la force majeure après une cyberattaque qui a perturbé cinq terminaux à conteneurs en Afrique du Sud. Aucune fuite de données n'a été identifiée."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Recevez l'actu XADIKOA chaque jour sur WhatsApp : https://whatsapp.com/channel/0029VbE2m7u0wajvDTnIfs2Y"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Source : Business Tech Africa, 7 décembre 2026 — https://www.businesstechafrica.co.za/article/breaking-news-today-monday-7-december-2026"
+  }
+ ],
+ "themes": [
+  "Afrique du Sud",
+  "Transnet",
+  "cyberattaque",
+  "ports",
+  "logistique",
+  "cybersécurité"
+ ],
+ "photoDescription": "Vue aérienne du terminal à conteneurs du port de Durban, avec ses grues et ses navires à quai",
+ "photoLegende": "Le port de Durban, l'une des grandes portes d'entrée commerciales de l'Afrique australe.",
+ "photoCredit": "Media Club / Wikimedia Commons (CC BY-SA 2.0)"
+}
