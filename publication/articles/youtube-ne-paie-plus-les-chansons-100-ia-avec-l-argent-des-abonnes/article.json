@@ -1,0 +1,71 @@
+{
+ "titre": "Chansons 100 % IA : YouTube ne les paie plus avec l'argent des abonnés",
+ "rubrique": "tendance",
+ "chapo": "YouTube exclut les morceaux entièrement générés par IA de la cagnotte des abonnements, et déploie un outil qui repère les fausses voix d'artistes. Une bonne nouvelle pour les chanteurs africains copiés par des clones ?",
+ "corps": [
+  {
+   "_type": "paragraphe",
+   "texte": "Tu as peut-être déjà écouté, sans le savoir, un « faux » son de ton artiste préféré, chanté par une voix clonée. YouTube veut mettre de l'ordre. Comme le rapporte Music In Africa le 10 décembre, la plateforme annonce trois mesures pour encadrer l'intelligence artificielle dans la musique."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Pas d'argent des abonnés pour les morceaux 100 % IA"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "La mesure la plus forte : les morceaux entièrement générés par IA seront exclus de la cagnotte de redevances financée par les abonnements. L'objectif affiché est que cet argent revienne aux créateurs humains. YouTube n'a toutefois pas expliqué comment il décidera qu'un morceau est entièrement généré par IA."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Un détecteur de voix clonées"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Deuxième mesure : un outil, en cours de déploiement, recherche les contenus IA qui imitent la voix chantée des artistes participants. Si une correspondance est trouvée, l'artiste choisit : demander le retrait de la vidéo, ou la laisser en ligne. Ces outils s'appuient sur Content ID, le système déjà utilisé par YouTube pour gérer les contenus protégés."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Troisième mesure : YouTube et YouTube Music vont mettre à jour leurs règles et leurs recommandations pour limiter la diffusion de contenus IA de faible qualité, et afficher des étiquettes plus claires quand l'IA a joué un rôle important dans la création d'un morceau."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "L'industrie applaudit"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Selon Music In Africa, plusieurs acteurs ont salué ces annonces : Michael Nash, directeur numérique d'Universal Music Group, l'artiste Daddy Yankee, pour qui ces outils peuvent aider les musiciens à garder le contrôle de leur identité vocale, Jonathan Strauss, PDG de Create Music Group, et Harvey Mason Jr., PDG de la Recording Academy."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Et pour les artistes africains ?"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Les voix des stars de l'afrobeats, du coupé-décalé ou de la rumba sont des cibles faciles pour les clones. Un outil qui permet de repérer et retirer ces imitations peut protéger leurs revenus et leur image. Reste une question : ces outils seront-ils accessibles aux artistes indépendants, pas seulement aux grandes maisons de disques ? Le calendrier et les détails de mise en œuvre n'ont pas encore été précisés."
+  },
+  {
+   "_type": "aRetenir",
+   "points": [
+    "Les morceaux 100 % IA exclus de la cagnotte des abonnements YouTube.",
+    "Un outil détecte les voix chantées imitées par l'IA.",
+    "Étiquettes plus claires et moins de contenus IA de faible qualité dans les recommandations.",
+    "Calendrier et définition précise du « 100 % IA » pas encore annoncés."
+   ]
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Source : Music In Africa, « YouTube excludes fully AI-generated music from subscription royalty pay-outs », 10 décembre 2026 — https://musicinafrica.net/magazine/youtube-excludes-fully-ai-generated-music-from-subscription-royalty-pay-outs/"
+  }
+ ],
+ "themes": [
+  "YouTube",
+  "intelligence artificielle",
+  "musique",
+  "droits d'auteur",
+  "streaming"
+ ],
+ "photoDescription": "Les mains d'un musicien jouent sur un clavier rouge en studio",
+ "photoLegende": "La création humaine, au cœur des nouvelles règles de YouTube (photo d'illustration).",
+ "photoCredit": "Photo : Dominik Gryzbon / Pexels",
+ "datePublication": "2026-12-11T11:00:00Z"
+}
