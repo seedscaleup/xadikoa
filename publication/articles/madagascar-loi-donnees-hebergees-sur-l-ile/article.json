@@ -1,0 +1,103 @@
+{
+ "titre": "Tes photos, tes messages, tes données : Madagascar veut les garder chez lui",
+ "rubrique": "tendance",
+ "chapo": "Les députés malgaches ont voté un texte qui demande d'héberger sur l'île les données collectées dans le pays. Protection ou facture en plus ? On t'explique simplement où dorment tes données, et ce que ça peut changer.",
+ "corps": [
+  {
+   "_type": "paragraphe",
+   "texte": "Tu prends une photo à Antananarivo. Où va-t-elle ? Dans « le cloud », dit-on. En réalité, elle dort dans un ordinateur, dans un bâtiment, dans un pays. Et ce pays est souvent très loin de chez toi."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Madagascar veut changer cela. Le 10 décembre, l'Assemblée nationale a adopté un projet de loi sur les communications électroniques et les infrastructures numériques. Il doit remplacer la loi télécoms de 2005, explique l'Agence Ecofin. Il n'est pas encore en vigueur."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Ce que dit le texte"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Le principe : les données collectées ou produites à Madagascar doivent être hébergées sur place, dans des centres certifiés. On ne pourrait envoyer à l'étranger que des données secondaires, des archives ou des sauvegardes. Et si une copie contient des données personnelles, il faudrait une autorisation ou une déclaration auprès de la CMIL, l'autorité malgache chargée de ces questions."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Les petites structures sont épargnées : celles qui ont moins de 50 employés, ou moins d'un milliard d'ariary de chiffre d'affaires, environ 216 000 dollars. Mais l'exemption tombe pour les données sensibles, comme la santé ou la biométrie, et pour des secteurs comme la finance."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Pourquoi c'est important"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Une donnée obéit en grande partie aux règles du pays où elle est stockée. Si ton dossier médical dort à l'étranger, un autre État peut avoir son mot à dire. Garder les données chez soi, c'est donc garder la main : sur la loi qui s'applique, et sur le juge à qui s'adresser."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "C'est aussi un enjeu de métier. Un centre de données, ce sont des techniciens, des ingénieurs, de l'électricité et des contrats locaux."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Le revers de la médaille"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Héberger chez soi a un coût. Il faut des bâtiments sûrs, du courant stable et des équipes formées. Si l'offre locale est rare, elle peut être chère, et la facture finit souvent chez l'entreprise, puis chez le client. Aucun effet sur les prix n'a été annoncé à ce stade."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Autre question : une donnée stockée au pays est-elle mieux protégée ? Pas automatiquement. Tout dépend de qui peut la consulter, et de qui contrôle ceux qui la consultent. La proximité ne remplace pas les garde-fous."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Et le téléphone par satellite ?"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Le texte encadre aussi la téléphonie mobile par satellite. Elle serait réservée aux opérateurs disposant d'une licence adaptée et d'une autorisation du régulateur, l'ARTEC. L'accès à Internet par satellite n'est pas visé de façon générale."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Les opérateurs devraient aussi partager plus facilement leurs pylônes et leurs conduits. L'idée : éviter de construire trois fois la même chose au même endroit."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Ce que tu peux faire dès aujourd'hui"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Pas besoin d'attendre une loi. Regarde quelles applications ont accès à tes photos et à ta position. Active la double vérification. Et avant d'envoyer une pièce d'identité par messagerie, demande-toi qui pourra encore la lire dans cinq ans."
+  },
+  {
+   "_type": "aRetenir",
+   "points": [
+    "Texte adopté par l'Assemblée nationale le 10 décembre 2026, pas encore en vigueur.",
+    "Les données produites à Madagascar seraient hébergées dans le pays.",
+    "Les petites structures sont exemptées, sauf données sensibles.",
+    "Stocker au pays ne suffit pas : il faut aussi des contrôles."
+   ]
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Tu préfères que tes données dorment chez toi ou à l'étranger ? Dis pourquoi en commentaire."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Recevez l'actu XADIKOA chaque jour sur WhatsApp : https://whatsapp.com/channel/0029VbE2m7u0wajvDTnIfs2Y"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Source : Agence Ecofin, « Télécoms, satellites, données : ce que le nouveau projet de loi va changer à Madagascar », 15 décembre 2026 — https://www.agenceecofin.com/actualites-numerique/1512-144430-telecoms-satellites-donnees-ce-que-le-nouveau-projet-de-loi-va-changer-a-madagascar"
+  }
+ ],
+ "themes": [
+  "Madagascar",
+  "données personnelles",
+  "numérique",
+  "souveraineté numérique",
+  "télécoms"
+ ],
+ "photoDescription": "Maisons colorées étagées sur une colline d'Antananarivo",
+ "photoLegende": "Les hauteurs d'Antananarivo, la capitale malgache (photo d'archives, 2008).",
+ "photoCredit": "Olivier Lejade, CC BY-SA 2.0, via Wikimedia Commons",
+ "datePublication": "2026-12-16T10:17:23+01:00"
+}

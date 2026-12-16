@@ -1,0 +1,103 @@
+{
+ "titre": "Sa bouche bouge, mais ce n'est pas sa voix : 4 réflexes contre les faux par IA",
+ "rubrique": "tendance",
+ "chapo": "Un faux président, un faux journal télévisé, une voix remplacée : les vidéos truquées circulent vite sur nos téléphones. Trois enquêtes de vérification faites sur le Cameroun montrent comment les démasquer, sans être expert.",
+ "corps": [
+  {
+   "_type": "paragraphe",
+   "texte": "Tu ouvres WhatsApp. Un oncle a envoyé une vidéo : un homme politique connu y lâche une phrase énorme. Son visage est là. Sa bouche bouge. Sauf que, parfois, ce n'est pas lui qui parle."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Le Cameroun en a vu passer plusieurs en un an. Des équipes de vérification les ont démontées une par une. Leur méthode est utile partout, de Dakar à Kinshasa, surtout en période électorale."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Cas n° 1 : on change la voix"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "En avril 2026, Africa Check examine une vidéo où un homme politique camerounais semble défendre une idée explosive. Premier indice : les lèvres et la voix ne sont pas synchronisées. L'équipe retrouve l'émission d'origine, diffusée par une chaîne de télévision en novembre 2025. Même séquence, mais autre voix et autre propos. Le son avait été remplacé."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Cas n° 2 : on invente un discours entier"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "En octobre 2025, une vidéo de plus de deux minutes attribue à un président d'Afrique de l'Ouest un appel lié à l'élection au Cameroun. Elle est partagée environ 1 900 fois, selon Congo Check. Aucune source officielle, aucun média fiable n'en parle. Les outils de détection penchent pour l'IA. Verdict de Congo Check : une vidéo entièrement fabriquée."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Cas n° 3 : on imite un journal télé"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "En janvier 2026, Data-Check analyse un faux extrait habillé aux couleurs d'une grande chaîne d'information. Il a dépassé 59 000 vues sur Facebook. L'équipe remonte au discours original, sur la chaîne YouTube officielle : le détail « choquant » raconté par le faux journal n'y existe pas. Un outil estime la voix off générée par IA à 99,1 %."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Les 4 réflexes"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "1. Regarde les lèvres. Si la bouche et le son ne tombent pas ensemble, méfie-toi."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "2. Cherche l'original. Tape le nom de la personne et deux mots de la phrase. Une déclaration énorme laisse des traces dans plusieurs médias."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "3. Va à la source citée. Un logo de chaîne se copie en deux minutes. Vérifie sur le compte officiel de cette chaîne."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "4. Attends avant de transférer. Plus une vidéo te met en colère, plus elle mérite une pause."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Un mot sur les détecteurs d'IA : ils aident, mais ne tranchent pas seuls. Dans le cas du faux journal, le même outil donnait 50 % pour la publication et 99,1 % pour la voix. C'est la recherche de l'original qui fait la vraie preuve."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Le plus dangereux, c'est nous"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Le faux n'a pas besoin d'être parfait. Il a juste besoin d'arriver par quelqu'un en qui on a confiance. Quand une vidéo monte des gens les uns contre les autres, ne pas la partager est déjà un geste utile. Et si tu l'as déjà envoyée ? Dis-le dans le même groupe. Ça prend dix secondes."
+  },
+  {
+   "_type": "aRetenir",
+   "points": [
+    "Une vraie vidéo peut porter une fausse voix.",
+    "Le meilleur test : retrouver la vidéo d'origine.",
+    "Les détecteurs d'IA donnent un indice, pas un verdict.",
+    "Une vidéo qui met en colère mérite une pause avant le partage."
+   ]
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Quelle est la fausse vidéo la plus crédible que tu aies reçue ? Dis-le en commentaire, sans la repartager."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Recevez l'actu XADIKOA chaque jour sur WhatsApp : https://whatsapp.com/channel/0029VbE2m7u0wajvDTnIfs2Y"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Source : Africa Check, 25 avril 2026 — https://africacheck.org/fr/fact-checks/meta-programme-fact-checks/cameroun-mefiez-vous-de-cette-video-manipulee-de-lhomme ; Congo Check, 22 octobre 2025 — https://congocheck.net/cette-video-virale-pretendant-montrer-ibrahim-traore-sexprimer-sur-les-elections-au-cameroun-est-un-deepfake/ ; Data-Check, 13 janvier 2026 — https://data-check.org/cameroun-cette-video-pretendant-que-paul-biya-a-fait-son-discours-de-fin-dannee-sans-cligner-des-yeux-est-un-deepfake/"
+  }
+ ],
+ "themes": [
+  "intelligence artificielle",
+  "deepfake",
+  "désinformation",
+  "WhatsApp",
+  "élections"
+ ],
+ "photoDescription": "Une jeune femme au téléphone, adossée à un arbre",
+ "photoLegende": "Une femme au téléphone (photo d'illustration, 2015).",
+ "photoCredit": "Nebiyu.s, CC BY-SA 4.0, via Wikimedia Commons",
+ "datePublication": "2026-12-16T10:25:23+01:00"
+}
