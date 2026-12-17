@@ -1,0 +1,107 @@
+{
+ "titre": "Envoyer de l'argent au pays : une appli nigérienne montre les frais avant de valider",
+ "rubrique": "business",
+ "chapo": "À une semaine de Noël, la diaspora envoie de l'argent à la famille. Deux Nigériens ont lancé Sako, une application avec un simulateur de frais. L'occasion de se poser la bonne question : sur 100 euros envoyés, combien arrivent vraiment ?",
+ "corps": [
+  {
+   "_type": "paragraphe",
+   "texte": "Décembre, c'est le mois du message vocal qui commence par « Comment tu vas, mon enfant ? ». On connaît la suite. Les fêtes approchent, et à Paris, Bruxelles ou Montréal, beaucoup ouvrent leur application de transfert."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "L'argent part. La famille reçoit un peu moins. Entre les deux, il y a des frais que personne n'aime regarder. Une jeune entreprise nigérienne a choisi de les afficher."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Sako, c'est quoi ?"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Selon We Are Tech Africa, Sako a été fondée en 2025 par Abdoul Zacharie et Aziz Moussa. L'application permet d'envoyer de l'argent vers des comptes mobile money, depuis l'Union européenne, le Royaume-Uni, les États-Unis, le Canada ou les Émirats arabes unis."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Le Niger, le Tchad, le Bénin, le Burkina Faso, le Mali, le Sénégal et la Côte d'Ivoire font partie des pays cités pour la réception. L'application compte plus de 5 000 téléchargements sur le Play Store. C'est un début, pas encore un géant."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Elle propose aussi un simulateur de frais, la recharge de téléphone et le paiement de factures. Les transferts entre deux comptes Sako sont annoncés sans frais."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Précision importante : l'article ne compare pas ses prix à ceux des autres. Nous ne disons donc pas que Sako est moins chère, et ceci n'est pas une recommandation."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Les frais se cachent à deux endroits"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Le premier est visible : la commission affichée à l'écran. Le second est plus discret : le taux de change. Un service peut annoncer « zéro frais » et se rattraper en changeant tes dollars à un taux moins bon."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Le franc CFA a une parité fixe avec l'euro : 1 euro vaut 655,957 FCFA. C'est une règle pratique. Si tu envoies 100 euros vers une zone CFA, la valeur de départ est d'environ 65 600 FCFA. La différence avec ce que reçoit ta mère, c'est le vrai prix du transfert."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Le réflexe qui change tout"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Avant de valider, ne regarde pas la taille du mot « gratuit ». Regarde une seule ligne : le montant que la personne va recevoir. Compare cette ligne sur deux ou trois services, pour la même somme et le même jour."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Pense aussi aux frais de retrait. L'argent arrivé sur un téléphone n'est pas encore du riz dans la marmite. Et regroupe tes envois quand c'est possible : trois petits transferts coûtent parfois plus cher qu'un seul."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Enfin, vérifie le nom et le numéro. Deux fois. Et méfie-toi des messages urgents : appelle la personne avant d'envoyer, surtout en période de fêtes."
+  },
+  {
+   "_type": "intertitre",
+   "texte": "Une question de respect"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Les Nations unies se sont fixé un objectif : ramener le coût de ces transferts à moins de 3 % d'ici 2030. Derrière ce chiffre, il y a des heures de ménage, de livraison, de garde de nuit."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Que des jeunes Africains s'attaquent au problème est une bonne nouvelle. Leur vrai examen sera simple : la confiance, la sécurité, et le montant affiché à l'arrivée."
+  },
+  {
+   "_type": "aRetenir",
+   "points": [
+    "Sako, fondée en 2025 par deux Nigériens, permet d'envoyer de l'argent vers le mobile money.",
+    "L'application propose un simulateur de frais ; la source ne dit pas qu'elle est moins chère.",
+    "Les frais se cachent dans la commission et dans le taux de change.",
+    "Le bon réflexe : comparer le montant reçu, pas la publicité."
+   ]
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Combien perds-tu à chaque envoi ? Fais le calcul et dis-le en commentaire."
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Recevez l'actu XADIKOA chaque jour sur WhatsApp : https://whatsapp.com/channel/0029VbE2m7u0wajvDTnIfs2Y"
+  },
+  {
+   "_type": "paragraphe",
+   "texte": "Source : We Are Tech Africa, « Niger : Sako simplifie les transferts d'argent entre la diaspora et l'Afrique », 16 décembre 2026 — https://www.wearetech.africa/fr/fils/solutions/niger-sako-simplifie-les-transferts-d-argent-entre-la-diaspora-et-l-afrique"
+  }
+ ],
+ "themes": [
+  "Niger",
+  "diaspora",
+  "transfert d'argent",
+  "mobile money",
+  "fintech"
+ ],
+ "photoDescription": "Le pont Kennedy sur le fleuve Niger, à Niamey",
+ "photoLegende": "Le pont Kennedy, à Niamey, au Niger (photo d'illustration, 2023).",
+ "photoCredit": "Barke11, CC BY-SA 4.0, via Wikimedia Commons",
+ "datePublication": "2026-12-17T10:40:35+01:00"
+}
