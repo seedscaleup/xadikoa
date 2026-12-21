@@ -86,6 +86,7 @@ export default defineType({
       initialValue: () => new Date().toISOString(),
       validation: (Rule) => Rule.required(),
     }),
+    defineField({name: 'driveId', title: 'Fichier Google Drive (id)', description: 'Rempli automatiquement quand la vidéo vient du Drive (Perpétue).', type: 'string', readOnly: true}),
     defineField({
       name: 'exemple',
       title: 'Contenu d’exemple, à remplacer',

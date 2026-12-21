@@ -1581,7 +1581,7 @@ class Component extends DCLogic {
     (raw.videos || []).forEach(v => {
       if (!v.datePublication || new Date(v.datePublication).getTime() > now) return;
       const m = media(v.url, v.fichier), thumb = v.miniature || v.miniatureUrl;
-      if (v.format === 'episode') EPISODES.push({ n: 'Ép. ' + (v.numero || ''), t: v.titre, d: v.duree || '', date: toIso(v.datePublication), ph: thumb, desc: v.description || '', ...m });
+      if (v.format === 'episode') EPISODES.push({ n: v.numero ? 'Ép. ' + v.numero : 'Vidéo', t: v.titre, d: v.duree || '', date: toIso(v.datePublication), ph: thumb, desc: v.description || '', ...m });
       else if (v.format === 'short' && catIds.has(v.rubrique)) { SHORTS.push({ id: v._id, t: v.titre, d: v.duree || '', cat: v.rubrique, photo: v.titre, ...m }); SHORT_PH[v._id] = thumb; }
     });
 
