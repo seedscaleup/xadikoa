@@ -1,0 +1,128 @@
+{
+  "titre": "Cyberattaque à la BOAD : LockBit dit avoir volé 257 Go et réclame une rançon avant le 8 janvier",
+  "rubrique": "business",
+  "chapo": "La Banque ouest-africaine de développement, basée à Lomé, a confirmé une attaque par rançongiciel avec fuite de données. Le groupe LockBit revendique le vol de 257 Go, un chiffre non vérifié, et fixe un ultimatum au 8 janvier. Nos institutions sont-elles prêtes ?",
+  "corps": [
+    {
+      "_type": "intertitre",
+      "texte": "Ce qui s'est passé : une banque régionale piratée, des pirates qui fixent un ultimatum"
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "La Banque ouest-africaine de développement (BOAD), dont le siège est à Lomé, au Togo, a confirmé le samedi 26 décembre 2026 avoir été victime d'une cyberattaque de type rançongiciel. Dans un communiqué daté de ce jour-là, elle reconnaît une « divulgation non autorisée de données », observée sur des sources externes, selon l'AFP reprise par Le360 Afrique."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "De son côté, le groupe cybercriminel LockBit affirme être derrière l'attaque. Il dit avoir dérobé environ 257 gigaoctets (Go) de données, soit 215 421 fichiers répartis dans 25 907 dossiers. Le groupe exige une rançon et fixe au 8 janvier 2027, à 12 h 50 GMT, la date limite avant une éventuelle publication des fichiers, rapportent AFREEQUE et Bénin Web TV."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Attention : ces chiffres sont une revendication des pirates. Ils n'ont pas été vérifiés de façon indépendante, et la BOAD n'a confirmé ni l'identité des attaquants, ni le volume des données, ni une demande de rançon. Selon Bénin Web TV, le nom de domaine de la banque figure sur le portail des pirates depuis le 24 décembre, soit deux jours avant le communiqué officiel."
+    },
+    {
+      "_type": "intertitre",
+      "texte": "Le contexte : qui est la BOAD, qui est LockBit ?"
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "La BOAD est la banque de développement commune aux huit pays de l'Union monétaire ouest-africaine (UMOA), la zone qui partage le franc CFA émis par la BCEAO : Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal et Togo. Elle ne gère pas de comptes courants pour les particuliers. Son métier, c'est de financer de grands projets : routes, énergie, agriculture, infrastructures."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Pour donner une idée de son poids, Financial Afrik rappelle qu'elle a approuvé en 2026 un paquet de 157,5 milliards de FCFA de nouveaux financements. Autrement dit, la BOAD détient des dossiers sensibles sur des projets publics, des partenaires et des États entiers. C'est précisément ce qui en fait une cible attrayante."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "LockBit, lui, n'est pas un inconnu. Ce réseau figurait parmi les groupes de rançongiciels les plus actifs au monde avant une opération internationale menée en février 2024 par les polices de dix pays, sous la coordination de l'agence britannique de lutte contre la criminalité, rappelle AFREEQUE. Le groupe a pourtant survécu et annoncé la reprise de ses activités en septembre 2025. C'est sa nouvelle version, baptisée LockBit 5.0, qui a inscrit la BOAD sur sa liste de victimes."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Un rançongiciel (ransomware en anglais) est un logiciel malveillant qui exploite des failles de sécurité pour chiffrer et bloquer des systèmes informatiques, puis exiger de l'argent pour les débloquer. En cas de refus, et parfois même après paiement, les données volées peuvent être publiées ou revendues à d'autres pirates, souligne l'AFP."
+    },
+    {
+      "_type": "intertitre",
+      "texte": "Pourquoi c'est important : la confiance, nerf de la guerre financière"
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Une banque de développement vit de la confiance de ses partenaires : États, bailleurs de fonds, investisseurs, entreprises qui exécutent les projets. Si des documents internes, contrats ou pièces d'identité se retrouvent en ligne, ce sont des centaines de personnes et d'organisations qui deviennent exposées à des arnaques ciblées, à l'usurpation d'identité ou à des pressions."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Le chercheur français en cybersécurité Clément Domingo, connu sous le pseudonyme SaxX, a examiné des échantillons diffusés par les pirates. Selon AFREEQUE, il dit y avoir repéré des passeports, des accords de confidentialité et le compte rendu d'une réunion tenue fin novembre sur des financements. L'authenticité de ces pièces n'est pas établie à ce stade."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "L'affaire tombe à un moment où toute la région accélère sa transformation numérique. Paiements mobiles, administration en ligne, banques digitales : plus nos institutions se connectent, plus elles deviennent des cibles. La BOAD n'est d'ailleurs pas seule ce mois-ci. Au Malawi, la banque NBS Bank a suspendu une partie de ses services numériques le 22 décembre après une cyberattaque, avant un rétablissement partiel le 26 décembre, selon The Nation Malawi cité par AFREEQUE."
+    },
+    {
+      "_type": "intertitre",
+      "texte": "Les réactions : la BOAD rassure et appelle à la vigilance"
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Dans son communiqué, la banque assure avoir réagi dès les premiers signes d'intrusion et protégé ses activités essentielles. Elle affirme aussi avoir lancé une enquête avec des experts et saisi les autorités compétentes."
+    },
+    {
+      "_type": "citation",
+      "texte": "« Dès la détection de l'anomalie, nos services informatiques ont déployé les mesures conservatoires nécessaires et placé les systèmes critiques sous surveillance renforcée afin d'assurer la continuité des activités essentielles de l'institution. » BOAD, communiqué du 26 décembre 2026, cité par l'AFP dans Le360 Afrique, 28 décembre 2026"
+    },
+    {
+      "_type": "citation",
+      "texte": "« Des investigations approfondies sont en cours, avec l'appui d'experts, pour déterminer l'origine et le périmètre exacts de cet incident. Les démarches requises auprès des autorités compétentes sont engagées. » BOAD, communiqué du 26 décembre 2026, cité par l'AFP dans Le360 Afrique, 28 décembre 2026"
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "La BOAD demande à ses partenaires et au grand public de s'en tenir aux informations officielles et de se méfier des sollicitations inhabituelles, précise Financial Afrik. Traduction concrète : si vous recevez un e-mail, un appel ou un message WhatsApp qui se réclame de la BOAD et vous demande de l'argent ou des informations personnelles, méfiance. Les escrocs profitent souvent de ce genre d'affaire pour lancer des campagnes d'hameçonnage."
+    },
+    {
+      "_type": "intertitre",
+      "texte": "Ce qu'on sait, ce qu'on ne sait pas encore"
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Ce qui est confirmé : la BOAD a bien subi une attaque par rançongiciel, des données ont été divulguées sans autorisation, une enquête est en cours et les autorités ont été saisies. Ce qui reste une revendication : le volume de 257 Go, le nombre de fichiers, la signature LockBit et l'ultimatum du 8 janvier."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Ce qu'on ignore : la nature exacte des données touchées, le montant éventuellement réclamé, et si la banque compte négocier ou non. Le communiqué ne mentionne pas non plus d'interruption des opérations, note Financial Afrik. La BOAD a promis de partager de nouveaux éléments vérifiés au fil de l'enquête."
+    },
+    {
+      "_type": "aRetenir",
+      "texte": "• La BOAD a confirmé le 26 décembre une cyberattaque par rançongiciel avec fuite de données.\n• LockBit dit avoir volé 257 Go, mais ce chiffre n'est pas vérifié.\n• Ultimatum des pirates : 8 janvier 2027, 12 h 50 GMT.\n• Méfiez-vous de tout message inhabituel se réclamant de la BOAD."
+    },
+    {
+      "_type": "intertitre",
+      "texte": "Et maintenant ? Deux dates à surveiller"
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Première date : le 8 janvier 2027. C'est l'échéance fixée par les pirates. Faute de paiement, ils menacent de rendre les fichiers publics ou de les vendre. Mais publier n'est pas prouver : il faudra encore vérifier ce que contiennent réellement ces fichiers."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Deuxième date, plus structurelle : le 1er janvier 2027. Selon AFREEQUE, les établissements financiers concernés par les nouvelles exigences de l'UMOA devront déclarer leurs incidents informatiques majeurs dans les dix heures suivant leur détection. Un délai de dix-huit mois leur sera ensuite accordé pour remplir l'ensemble des obligations prévues."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Alors, nos institutions sont-elles prêtes pour la guerre numérique ? L'affaire BOAD montre qu'aucune n'est à l'abri, même les plus solides. Elle montre aussi que la riposte se joue sur trois fronts : des systèmes mieux protégés, des règles de transparence plus strictes et des citoyens mieux informés. Sur ce dernier point, chacun peut agir dès aujourd'hui."
+    },
+    {
+      "_type": "paragraphe",
+      "texte": "Sources : AFREEQUE (https://afreeque.com/fr/news/lockbit-revendique-une-cyberattaque-contre-la-banque-ouest-africaine-boad) ; Financial Afrik (https://www.financialafrik.com/2026/12/27/boad-cyberattaque-rancongiciel-divulgation-donnees/) ; Le360 Afrique / AFP (https://afrique.le360.ma/economie/togo-la-banque-ouest-africaine-de-developpement-victime-dune-cyberattaque_FQAA5C3DKFHHFKHE7WUGDIXPX4/) ; Bénin Web TV (https://beninwebtv.bj/umoa-lockbit-5-0-menace-de-publier-257-go-de-donnees-attribuees-a-la-boad-dici-le-8-janvier-2027/)"
+    }
+  ],
+  "themes": [
+    "BOAD",
+    "cybersécurité",
+    "LockBit",
+    "rançongiciel",
+    "Togo",
+    "UMOA",
+    "banques africaines"
+  ],
+  "photoDescription": "Le siège de la Banque ouest-africaine de développement (BOAD) à Lomé : un bâtiment aux tours cylindriques beiges et façades en grille, entouré de cocotiers et de pelouse, sous un ciel bleu. Le logo « boad » est visible sur la façade.",
+  "photoLegende": "Le siège de la BOAD à Lomé. La banque a confirmé le 26 décembre une cyberattaque par rançongiciel.",
+  "photoCredit": "Financial Afrik (photo d'archive)",
+  "datePublication": "2026-12-30T10:45:00+01:00"
+}
